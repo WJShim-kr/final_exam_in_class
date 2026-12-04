@@ -1,0 +1,24 @@
+/* Independent exam practice; existing learning styles unchanged */
+.practice-intro p,.practice-question h3{line-height:1.65;overflow-wrap:anywhere;white-space:pre-wrap}
+.practice-stats,.practice-actions,.practice-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.practice-stats{color:var(--accent);font-size:13px}
+.practice-stats span,.practice-stats b{padding:7px 10px;background:var(--accent2);border-radius:9px}
+.practice-controls label{display:flex;gap:8px;align-items:center;flex:1;min-width:170px;color:var(--muted);font-size:13px}
+.practice-controls select{min-width:0;flex:1;font:inherit;padding:9px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}
+.practice-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--accent);font-weight:700;margin-bottom:12px}
+.practice-options{display:grid;grid-template-columns:1fr;gap:9px}
+.practice-options button{display:flex;gap:10px;align-items:flex-start;white-space:normal;overflow-wrap:anywhere;text-align:left;line-height:1.6;min-height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);padding:12px;cursor:pointer}
+.practice-options button span:first-child{flex:none}.practice-options button span:last-child{min-width:0}
+.practice-options button.chosen{background:var(--accent2);border-color:var(--accent)}
+.practice-options button.right{background:#eef8f2;border-color:#91c7a8;color:#226745}
+.practice-options button.incorrect{background:#fff1f3;border-color:#e3aeb5;color:#933949}
+.practice-submit{margin-top:12px;border:0;border-radius:12px;background:var(--accent);color:white;padding:12px 15px;cursor:pointer;font-weight:700}
+.practice-writing{width:100%;min-height:100px;font:inherit;line-height:1.6;border:1px solid var(--line);border-radius:12px;padding:12px;resize:vertical}
+.practice-explanation{margin-top:16px;background:#faf9fe;border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.75;overflow-wrap:anywhere}
+.practice-explanation h4{font-size:14px;margin:16px 0 5px}.practice-explanation h4:first-child{margin-top:0}
+.practice-explanation p{margin:4px 0 9px;font-size:14px;white-space:pre-wrap}
+.practice-option-explain{border-top:1px solid var(--line);padding:10px 0 2px;font-size:13px}
+.practice-good{color:var(--good)}.practice-bad{color:var(--bad)}
+.practice-model{font-weight:700;color:var(--accent)}.practice-vocab{color:var(--muted)}
+.practice-flag[aria-pressed=true]{background:var(--accent2);color:var(--accent);border-color:var(--accent)}
+@media(max-width:700px){.practice-controls label{min-width:100%}.practice-explanation{padding:12px}.practice-options button{padding:10px}}
