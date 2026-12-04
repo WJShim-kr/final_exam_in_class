@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>2026 10월 모의고사 기말대비 웹워크북</title>
 <link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="practice.css?v=1">
 </head>
 <body data-chapter="Mock" data-storage-key="mock-oct-v5" data-reset-label="10월 모의고사">
 <div class="shell">
@@ -30,6 +31,7 @@
   <button data-target="day2" class="nav-btn">12/2 · 32~40</button>
   <button data-target="parts" class="nav-btn">문장 해부</button>
   <button data-target="final" class="nav-btn">종합 체크</button>
+<button data-target="practice" class="nav-btn">실전 내신 대비</button>
 </nav>
 
 <main>
@@ -350,10 +352,16 @@
     <div class="result-box"><b>종합 체크 점수</b><span id="finalScore">아직 채점 전</span><button id="resetBtn" class="ghost-btn">10월 모의고사 답안 초기화</button></div>
   </article>
 </section>
+<section id="practice" class="lesson-section hidden"></section>
 </main>
 
 <footer><b>수업 운영</b> · C는 빠르게, B는 정답근거까지, A는 문장 해부와 변형까지. 15지문 전체를 한 번 회수하는 것이 1차 목표입니다.</footer>
 </div>
 <script src="app.js?v=14"></script>
+<script src="practice-mock-a.js?v=1"></script>
+<script src="practice-mock-b.js?v=1"></script>
+<script src="practice-mock-c.js?v=1"></script>
+<script src="practice-mock-d.js?v=1"></script>
+<script src="practice.js?v=1"></script>
 </body>
 </html>
